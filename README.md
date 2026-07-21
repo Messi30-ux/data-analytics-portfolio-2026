@@ -1,5 +1,5 @@
 
-# Data Analytics Portfolio — June-July 2026
+# Data Analytics Portfolio: June-July 2026
 
 ## About
 Mercy Oladipo | Digital Marketing Data Analyst
