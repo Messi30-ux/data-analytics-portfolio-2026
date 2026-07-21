@@ -13,13 +13,13 @@ Excel | MySQL | Power BI
 
 
 ## Projects
-### Project 1 — Social Media Engagement Analysis
+### Project 1: Social Media Engagement Analysis
 Analyzed 5,000 social media posts across 6 platforms to identify what drives engagement for African SMBs.
 Tools:  Excel | MySQL | Power BI
 Key Finding: TikTok delivers 4x more engagement than any other platform
 🔗 [View Full Project on GitHub] (https://github.com/Messi30-ux/social-media-engagement-analysis)
 
-### Project 2 — Superstore Sales Performance Analysis
+### Project 2: Superstore Sales Performance Analysis
 Analyzed 9,994 sales transactions to identify 
 profit drivers, loss-making products and 
 regional performance gaps.
@@ -29,7 +29,7 @@ Key Finding: 18.72% of all orders are unprofitable, driven by excessive discount
 
 🔗 [View Full Project on GitHub] (https://github.com/Messi30-ux/superstore-sales-analysis)
 
-### Project 3 — Social Media Advertising Analysis
+### Project 3: Social Media Advertising Analysis
 Analyzed 300,000 advertising campaigns across Facebook, Instagram, Twitter, and Pinterest to 
 identify what drives conversions and where ad budget is being wasted.
 
